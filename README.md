@@ -1,37 +1,26 @@
-# chromium_third_party_netty4
+# Netty Project
 
-#### 介绍
-第三方软件netty4
+Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.
 
-#### 软件架构
-软件架构说明
+## Links
 
+* [Web Site](http://netty.io/)
+* [Downloads](http://netty.io/downloads.html)
+* [Documentation](http://netty.io/wiki/)
+* [@netty_project](https://twitter.com/netty_project)
 
-#### 安装教程
+## How to build
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+For the detailed information about building and developing Netty, please visit [the developer guide](http://netty.io/wiki/developer-guide.html).  This page only gives very basic information.
 
-#### 使用说明
+You require the following to build Netty:
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+* Latest stable [Oracle JDK 7](http://www.oracle.com/technetwork/java/)
+* Latest stable [Apache Maven](http://maven.apache.org/)
+* If you are on Linux, you need [additional development packages](http://netty.io/wiki/native-transports.html) installed on your system, because you'll build the native transport.
 
-#### 参与贡献
+Note that this is build-time requirement.  JDK 5 (for 3.x) or 6 (for 4.0+) is enough to run your Netty-based application.
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+## Branches to look
 
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+Development of all versions takes place in each branch whose name is identical to `<majorVersion>.<minorVersion>`.  For example, the development of 3.9 and 4.0 resides in [the branch '3.9'](https://github.com/netty/netty/tree/3.9) and [the branch '4.0'](https://github.com/netty/netty/tree/4.0) respectively.
