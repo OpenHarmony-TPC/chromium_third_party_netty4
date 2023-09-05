@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_third_party_netty4",                   # 上游开源软件名全称
+        "License":"Khronos License","GPL-2.0-with-bison-exception","GPL-3.0+","Khronos Group License","LGPLStyleLicense","InvalidLicense","CC-PDDC"         # 上游开源软件中包含的许可证信息
+        "License File":"LICENSE.txt"       # 许可证所在文件路径
+        "Version Number": "cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
+        "Upstream URL": "https://chromium.googlesource.com/external/netty4.git@cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",   # 上游软件包发布地址
+        "Description": "第三方软件netty4"           # 开源软件功能描述
+    }
+]
