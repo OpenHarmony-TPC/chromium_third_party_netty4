@@ -1,6 +1,6 @@
 [
     {
-        "Name": "chromium_third_party_netty4",                   # 上游开源软件名全称
+        "Name": "netty4",                   # 上游开源软件名全称
         "License":"LGPLStyleLicense"        # 上游开源软件中包含的许可证信息
         "License File":"LICENSE.txt"       # 许可证所在文件路径
         "Version Number": "cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
@@ -8,7 +8,7 @@
         "Description": "第三方软件netty4"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_netty4",                   # 上游开源软件名全称
+        "Name": "netty4",                   # 上游开源软件名全称
         "License":"CC-PDDC"         # 上游开源软件中包含的许可证信息
         "License File":"LICENSE.txt"       # 许可证所在文件路径
         "Version Number": "cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
