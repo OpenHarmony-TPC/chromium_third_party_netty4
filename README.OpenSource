@@ -7,5 +7,14 @@
         "Owner": "huangjiewen2@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/external/netty4.git@cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
         "Description": "第三方软件netty4"
+    },
+    {
+        "Name": "netty4",
+        "License":"ImageMagick",
+        "License File":"LICENSE.txt",
+        "Version Number": "cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/netty4.git@cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
+        "Description": "第三方软件netty4"
     }
 ]
