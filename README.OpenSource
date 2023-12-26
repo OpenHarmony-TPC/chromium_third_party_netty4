@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "netty4",
+        "License":"Apache-2.0",
+        "License File":"LICENSE.txt",
+        "Version Number": "cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/netty4.git@cc4420b13bb4eeea5b1cf4f93b2755644cd3b120",
+        "Description": "第三方软件netty4，一个异步事件驱动的网络应用程序框架，用于快速开发可维护的高性能协议服务器和客户端"
+    }
+]
